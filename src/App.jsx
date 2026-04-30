@@ -6,7 +6,7 @@ import Login from "./Login";
 import Profile from "./Profile";
 import {Provider} from "react-redux"
 import appStore from "./utils/appStore";
-import {Feed} from "./feed";
+import {Feed} from "./Feed";
 import Connections from "./Connections";
 import Request from "./Request"
 
